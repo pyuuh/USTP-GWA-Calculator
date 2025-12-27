@@ -6,7 +6,7 @@ const message = document.getElementById("deansMessage");
 
 let subjectCount = 1;
 
-// Add new subject row depending on how many subs you take
+// Add new subject row depending how many subs you take
 addRowBtn.addEventListener("click", () => {
     subjectCount++;
 
@@ -14,8 +14,8 @@ addRowBtn.addEventListener("click", () => {
 
     row.innerHTML = `
         <td>Subject ${subjectCount}</td>
-        <td><input type="number" step="0.25" class="grade"></td>
-        <td><input type="number" step="1" class="units"></td>
+        <td><input type="number" step="0.01" class="grade"></td>
+        <td><input type="number" step="0.5" class="units"></td>
         <td class="product">0.00</td>
         <td><button class="remove">✕</button></td>
     `;
